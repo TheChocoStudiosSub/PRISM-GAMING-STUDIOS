@@ -34,5 +34,9 @@
       "destination": "https://vornika.thechocostudios.bond/:path*",
       "permanent": true
     }
-  ]
+  ],
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": "/:path*"
+  }
 }
