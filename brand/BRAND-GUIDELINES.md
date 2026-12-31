@@ -4,42 +4,46 @@
 
 - **Full name:** Vornika+-
 - **Short name:** Vornika
-- **Previous name:** Prism Gaming Studios (historical identity)
-- **Tagline:** Play Beyond the Ordinary.
-- **Category:** TCS ecosystem unit for game development, voluntarily integrated from an independent origin
-- **Product focus:** Browser games and Windows desktop applications distributed as `.exe` files
+- **Previous name:** Prism Gaming Studios (historical identity only)
+- **Category:** Short-form video production and storytelling
+- **Primary formats:** Vertical short videos, mini dramas, episodic stories, and cinematic social content
+- **Creative focus:** Original concepts, character-led narratives, visual storytelling, and AI-assisted video production
+- **Audience:** Global
 - **Source model:** Closed-source
 
 ## Brand idea
 
-Vornika+- is an original brand identity. The +- symbol represents learning through both strengths and shortcomings, then improving through each development iteration.
+Vornika+- is an original brand identity. The +- symbol represents the reality of creative work: recognising strengths and shortcomings, learning through each iteration, and continuing to improve.
 
 ## Brand positioning
 
-Vornika began as an independently developed creative initiative. It voluntarily joined The Choco Studios (TCS) after recognising the breadth of TCS's ideas and cross-disciplinary exploration, believing that the wider ecosystem could offer fresh perspectives and room for Vornika's own creative development. Vornika now serves as TCS's dedicated game-development unit while retaining the Vornika name, logo, tagline, and creative identity. Do not publish individual identities without explicit consent.
+Vornika+- develops original ideas into short-form video experiences. Its creative range includes mini dramas, romance, thriller, suspense, fantasy, horror, and other storytelling formats suited to vertical viewing. AI tools may support production, while creative direction, writing, pacing, and editorial decisions remain intentional.
 
-Vornika's documented scope includes browser games and Windows desktop game projects. Describe only products, features, and capabilities that have been confirmed. Do not imply an unverified release history or a large team.
+Vornika operates within The Choco Studios (TCS) ecosystem and retains its own brand identity and creative direction. Its audience and distribution ambition are global from the outset.
+
+Describe only products, features, capabilities, and releases that have been confirmed. Do not imply an unverified release history, large team, or audience metrics.
 
 ## Mission and approach
 
-Explore ideas with curiosity, build useful and enjoyable experiences, then refine them through testing and iteration. Keep the process practical, thoughtful, and open to learning.
+Turn original ideas into concise, memorable stories. Develop the premise, characters, story beats, visual direction, and rhythm before production. Review the finished work for narrative clarity, continuity, and quality.
 
 ## Values
 
-1. **Curiosity:** Ask questions, explore possibilities, and remain open to new ideas.
-2. **Creativity:** Give each idea room to become a distinct experience.
-3. **Craft:** Care about controls, performance, usability, and detail.
-4. **Accessibility:** Make experiences approachable and considerate of how people use them.
-5. **Iteration:** Test, learn, and improve through consistent refinement.
-6. **Collaboration:** Connect through shared ideas and respectful creative work.
+1. **Originality:** Give each story a distinct point of view.
+2. **Storytelling:** Make every scene serve the narrative.
+3. **Craft:** Care about pacing, continuity, sound, and visual detail.
+4. **Consistency:** Maintain coherent characters and creative direction.
+5. **Iteration:** Test, learn, and improve through refinement.
+6. **Global reach:** Make stories accessible to audiences across markets.
 
 ## Voice and writing
 
-- Clear, grounded, warm, and confident.
+- Clear, grounded, creative, and confident.
 - Avoid corporate language and exaggerated claims.
-- Use a neutral studio voice. Do not imply a group or team.
+- Use a neutral studio voice. Do not imply a group or team unless verified.
 - Do not publish a personal name or personal contact details.
 - Do not claim awards, team size, founding date, location, player counts, release dates, or partnerships unless independently verified.
+- Do not claim a video is released or published unless its public release has been verified.
 - Vornika is closed-source. Do not present source code as publicly available or invite public source-code contributions.
 - Do not add links or calls to action to source-code hosting services.
 
@@ -76,7 +80,7 @@ Use one clean system sans-serif family. Keep body text comfortably readable and 
 
 ### Layout and graphic language
 
-- Prefer a simple, spacious, single-column layout.
+- Prefer a simple, spacious layout with clear content hierarchy.
 - Separate sections with spacing and background colour changes.
 - Do not use decorative rules, dividers, borders, rings, orbit graphics, tickers, numbered section labels, or decorative microcopy.
 - Do not use gradients, glow, neon, glass effects, decorative blur, or conspicuous animation.
@@ -85,21 +89,11 @@ Use one clean system sans-serif family. Keep body text comfortably readable and 
 
 ## Relationship with The Choco Studios
 
-Vornika originated as an independent creative initiative. As it considered its future, Vornika recognised that TCS develops ideas across a broad range of fields and believed that joining the ecosystem could bring new perspectives and wider possibilities for its own creative growth. Vornika therefore voluntarily proposed joining TCS and becoming its dedicated game-development unit.
-
-Vornika's role is to lead the game-focused direction within the TCS ecosystem. When TCS develops a game initiative, Vornika is the dedicated unit through which that game work is initiated and developed. The integration is voluntary and was initiated by Vornika itself; Vornika was not originally created by TCS and is not an outside studio that merely collaborates with it.
-
-Vornika+- is the current identity of the same TCS game-development unit previously known as Prism Gaming Studios. The previous identity remains part of its history. The existing logo and creative direction are retained, and its projects must be documented, reviewed, and presented with their actual development status.
-
-### Approved description
-
-> Vornika+- began as an independent creative initiative and voluntarily joined The Choco Studios (TCS) ecosystem. It now serves as TCS's dedicated game-development unit, bringing its own identity and game-focused creativity into TCS's wider range of ideas and projects.
-
-Do not describe Vornika as a studio created by TCS, an external partner, or a merely temporary collaborator.
+Vornika+- operates within The Choco Studios (TCS) ecosystem. It retains its own name, logo, and creative direction while contributing its short-form video focus to the wider ecosystem. Public communication should describe this current role accurately and avoid presenting Vornika as a game-development studio.
 
 ## Contact
 
-Vornika is contacted through The Choco Studios using its public contact route. The public TCS contact email currently used for this purpose is:
+Vornika is contacted through The Choco Studios using its public contact route:
 
 `thechocostudios@gmail.com`
 
@@ -109,8 +103,8 @@ Do not replace this with a personal-name email address or invent additional cont
 
 - First mention: **Vornika+-**
 - Subsequent mentions: **Vornika**
-- Tagline: **Play Beyond the Ordinary.**
-- About tagline: **Quietly made. Openly played.**
+- Current category: **Short-form video studio**
+- Previous identity: **Prism Gaming Studios** (historical reference only)
 
 ## Accuracy rule
 
