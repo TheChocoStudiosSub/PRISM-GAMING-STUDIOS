@@ -1,63 +1,70 @@
 # Vornika+-
 
-**Play Beyond the Ordinary.**
+**Short stories. Big feelings.**
 
-Vornika+- (Vornika) began as an independently developed creative initiative. It later voluntarily joined The Choco Studios (TCS) after recognising the breadth of TCS's ideas and its exploration across different creative and technical fields. Vornika saw the TCS ecosystem as a wider environment that could bring fresh perspectives and help its own creative direction grow. It now serves as TCS's dedicated game-development unit while retaining the Vornika name, logo, tagline, and creative identity.
+Vornika+- is a creative video studio focused on short-form storytelling. It develops original concepts into compact, character-led videos designed to connect quickly and leave a lasting impression. Its creative range includes AI-assisted mini dramas, romance, thriller, suspense, fantasy, horror, and other short-form storytelling formats.
 
-Vornika's integration was initiated voluntarily by Vornika itself. Its public story is about a shared belief in the possibilities created by TCS's broad ideas and cross-disciplinary direction; private personal circumstances behind the decision are not part of Vornika's public profile. Public communication should focus on Vornika's creative role, projects, and actual development status.
+Vornika is part of The Choco Studios (TCS) ecosystem and maintains its own brand identity and creative direction. Its audience and distribution ambition are global from the outset.
 
 ## Identity
 
 - **Name:** Vornika+-
 - **Short name:** Vornika
-- **Previous name:** Prism Gaming Studios (retained for historical records)
-- **Tagline:** Play Beyond the Ordinary.
-- **Studio type:** TCS ecosystem unit for game development, voluntarily integrated from an independent origin
-- **Product focus:** Browser games and Windows desktop applications in `.exe` format
-- **Source model:** Closed-source. The repository is private and access is restricted.
+- **Previous name:** Prism Gaming Studios (historical identity)
+- **Category:** Short-form video production and storytelling
+- **Primary formats:** Vertical short videos, mini dramas, episodic stories, and cinematic social content
+- **Creative focus:** Original concepts, character-led narratives, visual storytelling, and AI-assisted video production
+- **Audience:** Global
+- **Source model:** Closed-source
 
-## About the studio
+## Positioning
 
-Vornika+- is an original identity. The +- symbol represents the reality of a creative process: recognising strengths and shortcomings, learning from each iteration, and continuing to improve.
+Vornika+- turns original ideas into short-form video experiences. The work is shaped around a clear premise, recognisable characters, purposeful pacing, and a strong visual direction. AI tools may support production, but they do not replace the creative decisions behind the story.
 
-Vornika works through curiosity, creativity, craft, accessibility, and iteration. Its independent beginning remains part of its story, while its place in TCS gives it a broader creative setting in which to explore new ideas and develop games.
+## Content formats
+
+- **Mini dramas:** Compact stories driven by conflict, choices, and emotional turns.
+- **Romance:** Relationships, chemistry, misunderstandings, and heartfelt moments.
+- **Thriller and suspense:** Mystery, tension, unexpected reveals, and cliffhangers.
+- **Fantasy and horror:** Imaginative worlds, eerie encounters, and atmospheric visual storytelling.
+- **Other short-form stories:** New genres and concepts that fit the brand's creative direction.
+
+## Distribution
+
+Vornika creates content for vertical-first viewing and global short-video platforms, including:
+
+- TikTok
+- Instagram Reels
+- YouTube Shorts
+
+Platform choices and publishing schedules may evolve with each production.
+
+## Creative approach
+
+1. Develop an original premise and intended audience experience.
+2. Shape characters, story beats, dialogue, and visual direction.
+3. Plan the video for short-form pacing and vertical framing.
+4. Produce scenes using suitable creative tools, including AI-assisted tools when appropriate.
+5. Review continuity, visual consistency, storytelling clarity, and final output before publishing.
+
+Only describe a title as released or published when its public release has been verified. Do not invent a portfolio, release history, audience metrics, awards, or partnerships.
 
 ## Relationship with The Choco Studios
 
-Vornika+- began as an independent creative initiative. As Vornika considered how to continue growing, it recognised that The Choco Studios (TCS) explores a broad range of ideas and works across multiple fields. Vornika believed that joining this wider ecosystem could introduce new perspectives, connect its game-focused creativity with ideas from other fields, and create more room for its development.
-
-Based on that belief, Vornika voluntarily approached TCS and proposed becoming part of its ecosystem. The result is a dedicated game-development unit within TCS: when TCS pursues game projects, Vornika is the game-focused branch that helps initiate and develop them. This is a voluntary integration initiated by Vornika, not a studio created by TCS or an external collaboration that sits outside the ecosystem.
-
-Vornika+- is the current identity of the same TCS game-development unit previously known as Prism Gaming Studios. The existing logo and creative direction are retained as requested; the former name remains part of the unit's history. Its projects are part of the TCS ecosystem and should be documented, reviewed, and presented with their actual development status.
-
-### Approved description
-
-> Vornika+- is an independently originated creative initiative that voluntarily joined The Choco Studios (TCS) ecosystem. It now serves as TCS's dedicated game-development unit, bringing its own identity and game-focused creativity into TCS's wider range of ideas and projects.
-
-Describe Vornika as a TCS game-development unit that voluntarily joined from an independent origin. Do not describe it as a unit created by TCS, an external partner, or a merely temporary collaborator.
+Vornika+- operates within The Choco Studios (TCS) ecosystem. It retains its own name, logo, and creative direction while contributing its short-form video focus to the wider ecosystem.
 
 ## Values
 
-- **Curiosity:** Explore questions and possibilities.
-- **Creativity:** Give ideas room to become distinct experiences.
-- **Craft:** Pay attention to controls, performance, and detail.
-- **Accessibility:** Make experiences approachable to use and play.
-- **Iteration:** Test, learn, and improve.
-- **Collaboration:** Connect through shared ideas and respectful work.
-
-## Project
-
-### Flappy Bird — first Vornika game project under TCS
-
-The first game project submitted for the Vornika branch is a single-file browser implementation of Flappy Bird. The current HTML file includes touch and keyboard controls, score tracking, a locally saved best score, and generated sound effects.
-
-This is the initial game contribution and starting point for the TCS game branch. It should not be presented as evidence of a large completed game catalogue or a separate Windows release.
-
-[Play Flappy Bird](./Flappy%20Bird.html)
+- **Originality:** Develop ideas with a distinct point of view.
+- **Storytelling:** Give each video a clear narrative purpose.
+- **Craft:** Pay attention to pacing, continuity, sound, and visual detail.
+- **Consistency:** Maintain coherent characters and creative direction.
+- **Iteration:** Review, learn, and improve each production.
+- **Global reach:** Make stories accessible to audiences across markets.
 
 ## Contact
 
-To contact Vornika, contact Vornika through The Choco Studios using the public TCS contact email:
+For creative enquiries and business communication, contact Vornika through The Choco Studios:
 
 [thechocostudios@gmail.com](mailto:thechocostudios@gmail.com)
 
@@ -68,18 +75,7 @@ To contact Vornika, contact Vornika through The Choco Studios using the public T
 
 ## Repository contents
 
-```text
-.
-├── brand/
-│   └── BRAND-GUIDELINES.md
-├── Flappy Bird.html
-├── Gemini_Generated_Image_ul5e1ul5e1ul5e1u.jpg
-├── Gemini_Generated_Image_v9omcvv9omcvv9om.jpg
-├── index.html
-└── README.md
-```
-
-The source code is closed-source. No public source-code access or contribution process is offered.
+The repository contains the Vornika+- website and supporting brand assets. Historical game files may remain in the repository archive, but they are not the current public focus of Vornika.
 
 ---
 
