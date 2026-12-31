@@ -1,6 +1,6 @@
 {
-  "name": "prism-gaming-studios",
-  "version": "1.0.0",
+  "name": "vornika-plus",
+  "version": "2.0.0",
   "private": true,
   "dependencies": {
     "@vercel/functions": "3.12.1"
